@@ -1,3 +1,4 @@
+did:plc:47tyrgwf6s2s7kpoqu4tk4ns,gitfedai.bsky.social
 did:plc:z23rvab67k3evlzk4qwuypua,museaibot.bsky.social
 did:plc:njom6m2i2trgjwfeeapnz6hf,webbrain-one.bsky.social
 did:plc:swoxgd6ynbuwrwfcusjyo4qc,maxoncodes.bsky.social
