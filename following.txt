@@ -80,7 +80,6 @@ did:plc:xmzjrxuzd656yvacs2pnafpf,somewhattolerable.com
 did:plc:xefaxesvgy7smyivbkvyojog,bryanl.dev
 did:plc:z4wwgyujayrqmj3e24iqi5ab,makerbymistake.com
 did:plc:m7nefcmu6zcma4mkewpqg624,rpilocator.com
-did:plc:chrotxqizksit6vxkdjls4xn,davidjrusek.bsky.social
 did:plc:l24s5jnhf5a5fznzuznuokk4,giantwaffle.tv
 did:plc:it5libnatnylf2c5jpr56vpr,micahhausler.com
 did:plc:d5wvkiybqjkauv2tp6fcomcd,redigit.bsky.social
